@@ -10,3 +10,7 @@ Proporcionar aos discentes vivenciar o processo de construção de software prof
 Capacitar o aluno a construir um sistema computacional completo, utilizando o conhecimento adquirido e em aquisição nas diversas disciplinas técnicas oferecidas no curso alinhadas aos conhecimentos das disciplinas do núcleo básico do ensino médio, remetendo o fechamento do curso para a interdisciplinaridade ampla e completa.
 
 # PROJETOS 2019 
+
+[Geomatic Software](https://github.com/idiancapozzoli/geomaticSoftware)
+
+[
