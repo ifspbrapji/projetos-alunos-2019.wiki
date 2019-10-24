@@ -15,4 +15,25 @@ Capacitar o aluno a construir um sistema computacional completo, utilizando o co
 
 [FindEats](https://github.com/gustavoIL/PJI-FindEats)
 
- 
+[Let Me Guide You](https://github.com/WILLNICK77/LetMeGuideYouOficial)
+
+[Passos da História](https://github.com/projeto-PDH/PDH)
+
+[Orientech](https://github.com/beatrizdsramos/Projetos)
+
+[Soyp](https://github.com/ReisCaua95/Soyp)
+
+[Bike Sense](www.github.com/Caio-Macedo-Cardoso)
+
+[CREPOR](https://github.com/victorbern/ProjetoCREPOR-IFSP2019 )
+
+[LocalIF](https://github.com/ANDRESSACAMILA/localIF)
+
+[Desmistificando o Veganismo](https://github.com/isabellafernands/Desmistificando-o-Veganismo/)
+
+[Turismo Incomum](https://github.com/geovanamenezes/Turismo-incomum)
+
+[EcoChanging](https://github.com/monique0310/EcoChanging/)
+
+[Terra de Vera Cruz](https://github.com/WictorDalbosco/TerraDeVeraCruz/)
+
