@@ -11,7 +11,7 @@ Capacitar o aluno a construir um sistema computacional completo, utilizando o co
 
 # PROJETOS 2019 
 
-[Geomatic Software](https://github.com/idiancapozzoli/geomaticSoftware)
+[Geomatic Software](https://github.com/idiancapozzoli/geomaticPJI)
 
 [FindEats](https://github.com/gustavoIL/PJI-FindEats)
 
